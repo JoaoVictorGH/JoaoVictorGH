@@ -9,7 +9,7 @@
 - **Tools:** Git, Docker, Postman
 
 ## 📚 Currently learning
-TypeScript · Next.js · Testing · AWS fundamentals · English
+TypeScript · Next.js · Testing · AWS fundamentals · English · Spanish
 
 ## 🔗 Links
 [Portfolio](https://joaovictorgh.github.io/Portifolio/) · [LinkedIn](https://www.linkedin.com/in/joaovictorhfs/) · joaovhfs@gmail.com
