@@ -12,6 +12,6 @@
 TypeScript · Next.js · Testing · AWS fundamentals · English · Spanish
 
 ## 🔗 Links
-[Portfolio](https://joaovictorgh.github.io/Portifolio/) · [LinkedIn](https://www.linkedin.com/in/joaovictorhfs/) · joaovhfs@gmail.com
+[Portfolio](https://joaovictorgh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/joaovictorhfs/) · joaovhfs@gmail.com
 
 📍 Brazil · 🌎 Open to remote and on-site (Uberaba-MG) opportunities
